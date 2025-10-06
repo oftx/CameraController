@@ -1,15 +1,49 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Created by https://www.toptal.com/developers/gitignore/api/android,gradle,kotlin
+# Edit at https://www.toptal.com/developers/gitignore?templates=android,gradle,kotlin
+
+### Android ###
+# Built application files
+*.apk
+*.aab
+*.ap_
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Built C/C++ libraries
+*.so
+
+# Dumps
+*.hprof
+
+# IDE
+.idea/
+.gradle/
 local.properties
+.DS_Store
+
+# Gradle
+build/
+# Avoid ignoring empty top-level patches folder
+!/patches/
+
+# Kotlinc
+.build/
+
+# Android Studio
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Misc
+google-services.json
+# End of https://www.toptal.com/developers/gitignore/api/android,gradle,kotlin
+t.txt
+*.log
